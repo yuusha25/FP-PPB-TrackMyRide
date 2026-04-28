@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "529020210799",
+    "project_id": "trackmyride-fecee",
+    "storage_bucket": "trackmyride-fecee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529020210799:android:c94362fbab9d8a92dc879a",
+        "android_client_info": {
+          "package_name": "com.example.trackmyride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT1yiQNH4YWE3kxaFhUogoXA5Egzj6omY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
